@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gym Trainer — enciclopedia de ejercicios y programas de entrenamiento</title>
+<meta name="description" content="Enciclopedia de ejercicios sin equipo, con ligas, con mancuernas y con máquinas, y programas de entrenamiento personalizados.">
+<link rel="canonical" href="https://arquitechthor.github.io/gym-trainer/">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">
+      <img class="nav-logo" src="assets/logo.svg" alt="" width="32" height="32">
+      Gym Trainer
+    </a>
+    <div class="nav-links">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="index.html#ejercicios">Ejercicios</a>
+      <a href="programa.html">Mi programa</a>
+      <a href="cuenta.html">Cuenta</a>
+      <a href="https://arquitechthor.github.io/">Arquitechthor</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+  </div>
+</nav>
+
+<main id="contenido" tabindex="-1">
+<header class="hero" id="top">
+  <div class="container">
+    <span class="eyebrow">Enciclopedia de ejercicios · Programas con tu cuenta Kopi</span>
+    <h1>Entra al <span class="acento">gimnasio</span></h1>
+    <p class="hero-desc">Cuatro zonas: peso corporal, ligas, mancuernas y máquinas. Cada ejercicio con su esquema, cómo se hace y los errores que conviene evitar. Con tu cuenta Kopi, además, un programa hecho a tu medida que avanza contigo semana a semana.</p>
+    <div class="panel-acciones"><a class="btn btn-primario" href="programa.html">Mi programa</a><a class="btn btn-secundario" href="#ejercicios">Ver ejercicios</a></div>
+  </div>
+</header>
+<div class="cinta" aria-hidden="true"></div>
+<section class="seccion-gym" id="zonas-seccion">
+  <div class="container">
+    <h2>Las zonas</h2>
+    <div class="zonas" id="zonas"></div>
+  </div>
+</section>
+<section class="seccion-gym" id="ejercicios">
+  <div class="container">
+    <h2>Ejercicios <span class="text-faint" id="cuantos"></span></h2>
+    <form class="filtros" onsubmit="return false" role="search">
+      <input class="input" id="f-q" type="search" placeholder="Buscar: sentadilla, glúteos, remo…" aria-label="Buscar ejercicios">
+      <select class="select" id="f-equipo" aria-label="Equipo"></select>
+      <select class="select" id="f-musculo" aria-label="Músculo"></select>
+      <select class="select" id="f-nivel" aria-label="Nivel"></select>
+    </form>
+    <div class="lista-ej" id="lista"><p class="text-faint">Cargando ejercicios…</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img class="nav-logo" src="assets/logo.svg" alt="" width="24" height="24" style="width:24px;height:24px;">
+        © 2026 Héctor Guzmán · Proyecto personal
+      </div>
+      <div class="footer-links">
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="https://github.com/arquitechthor/gym-trainer">Código fuente</a>
+      </div>
+    </div>
+    <p class="footer-legal">
+      Sitio personal, educativo y sin fines comerciales: sin publicidad, sin cookies y sin seguimiento. La enciclopedia se lee sin cuenta; el programa personalizado y el registro de sesiones necesitan tu cuenta Kopi.
+      Contenido original bajo
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>
+      · <a href="aviso-legal.html">Aviso legal y privacidad</a>.
+    </p>
+    <nav class="footer-sitios" aria-label="Webs de Héctor Guzmán">
+      <a href="https://kopitools.link">Kopi Tools</a>
+      <a href="https://arquitechthor.github.io/aws-trainer/">AWS Trainer</a>
+      <a href="https://arquitechthor.github.io/tech-trainer/">Tech Trainer</a>
+      <a href="https://arquitechthor.github.io/ai-trainer/">AI Trainer</a>
+      <a href="https://arquitechthor.github.io/english-trainer/">English Trainer</a>
+      <a href="https://arquitechthor.github.io/italian-trainer/">Italian Trainer</a>
+      <a href="https://arquitechthor.github.io/gym-trainer/" aria-current="true">Gym Trainer</a>
+      <a href="https://arquitechthor.github.io/personal-trainer/">Personal Trainer</a>
+      <a href="https://arquitechthor.github.io/#kopi-chess">Kopi Chess</a>
+      <a href="https://arquitechthor.github.io/#prompt-quest">Prompt Quest</a>
+      <a href="https://arquitechthor.github.io/">Arquitechthor</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/nav.js" defer></script>
+<script src="assets/config.js" defer></script>
+<script src="assets/gym.js" defer></script>
+<script src="assets/cuenta.js" defer></script>
+<script src="assets/enciclopedia.js" defer></script>
+</body>
+</html>
