@@ -423,6 +423,33 @@ def revisar(lista):
         for p in ['sentadilla', 'bisagra', 'empuje-h', 'core']:
             if p not in pats:
                 errores.append(f'{eq}: falta un ejercicio de {p}')
+    errores += revisar_medios({x['id'] for x in lista})
+    return errores
+
+
+def revisar_medios(ids):
+    """data/medios.json (fotos y vídeos de terceros de las fichas): ejercicio, archivo, licencia, fuente y crédito."""
+    ruta = RAIZ / 'data' / 'medios.json'
+    if not ruta.exists():
+        return []
+    m = json.loads(ruta.read_text(encoding='utf-8'))
+    errores = []
+    for i, lista in m['ejercicios'].items():
+        if i not in ids:
+            errores.append(f'medios: {i} no es un ejercicio')
+        for it in lista:
+            if it.get('tipo') not in ('imagen', 'video'):
+                errores.append(f'medios {i}: tipo tiene que ser imagen o video')
+            if not (RAIZ / it.get('src', '')).is_file():
+                errores.append(f'medios {i}: no existe {it.get("src")}')
+            if it.get('licencia') not in m['licencias']:
+                errores.append(f'medios {i}: licencia desconocida {it.get("licencia")}')
+            if it.get('fuente') not in m['fuentes']:
+                errores.append(f'medios {i}: fuente desconocida {it.get("fuente")}')
+            if not it.get('fuenteUrl', '').startswith('https://') or not it.get('alt'):
+                errores.append(f'medios {i}: faltan fuenteUrl (https) o alt')
+            if 'autor' not in it:
+                errores.append(f'medios {i}: falta autor ("" si la fuente no lo indica)')
     return errores
 
 

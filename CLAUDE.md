@@ -20,6 +20,19 @@ straight to `main`). Plain HTML/CSS/JS, no build. Spanish UI. Created 2026-12-20
   pattern, coloured by equipment (no photos, no third-party images).
 - `index.html` + `assets/enciclopedia.js`: zones and the filtered list (`?q=&equipo=&musculo=&nivel=`).
   `ejercicio.html?id=` + `assets/ejercicio.js`: the exercise page.
+- **Third-party images/videos only on the exercise page, never on the cards** (user's decision 2026-12-20: cards keep
+  the own SVG figures so the catalogue looks uniform; on the ficha what matters is showing how the exercise is done, so
+  mixed styles are fine). `data/medios.json` (hand-curated, checked by `scripts/ejercicios.py --revisar`) maps exercise
+  id → list of `{tipo: imagen|video, src, alt, autor ("" if the source gives none), licencia, fuente, fuenteUrl, ia?,
+  nota?}`; `licencias` and `fuentes` hold names and URLs. `ejercicio.js` draws them under the header with the credit
+  (author, source, licence, "generada con IA") and `nota` (e.g. "Con barra en lugar de mancuernas"). Files are copied
+  into `assets/medios/` (no hotlinking), resized to ≤ 900 px, otherwise unchanged; `aviso-legal.html#imagenes` covers
+  them. **License rule**: only free licences you can trust: Everkinetic drawings (Wikimedia Commons category "Weight
+  training diagrams", 900+ exercises, CC BY-SA 3.0, the first place to look), other Commons files with their licence
+  checked on the file page, and wger images marked as AI-generated or clearly the uploader's own. **Never** wger's
+  3D muscle renders, stock photos or app screenshots (uploaded with a CC tag but plainly not the uploader's), nor
+  free-exercise-db's photos (its README says they aren't public domain). In 2026-12-20: 34 of 48 exercises have
+  images; the rest keep only the figure.
 - `programa.html` + `assets/programa.js`: the generator (account only). Stored config `gym-trainer.programa`
   (`objetivo`, `dias` 2–5, `equipos`, `nivel`, `creado`); the programme is regenerated from it on every visit
   (splits and dosage documented at the top of the file; 4-week cycle, week 4 deload; bodyweight is always the

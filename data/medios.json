@@ -1,0 +1,645 @@
+{
+ "_leeme": "Fotos y vídeos de terceros, solo para la ficha de cada ejercicio (ejercicio.html), nunca para las tarjetas. Cada medio: tipo (imagen|video), src (copia local), alt, autor ('' si la fuente no lo indica), licencia (clave de 'licencias'), fuente (clave de 'fuentes'), fuenteUrl, y opcionales ia (la fuente la marca como generada con IA) y nota. Criterios en CLAUDE.md.",
+ "licencias": {
+  "cc-by-sa-3.0": {
+   "nombre": "CC BY-SA 3.0",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.es"
+  },
+  "cc-by-sa-4.0": {
+   "nombre": "CC BY-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
+  },
+  "cc-by-3.0": {
+   "nombre": "CC BY 3.0",
+   "url": "https://creativecommons.org/licenses/by/3.0/deed.es"
+  }
+ },
+ "fuentes": {
+  "wger": {
+   "nombre": "wger",
+   "url": "https://wger.de/"
+  },
+  "commons": {
+   "nombre": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/"
+  }
+ },
+ "ejercicios": {
+  "sentadilla": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/sentadilla-1.png",
+    "alt": "Sentadilla (ilustración)",
+    "autor": "",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/1963/view/",
+    "ia": true
+   }
+  ],
+  "zancada-atras": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/zancada-atras-1.png",
+    "alt": "Zancada hacia atrás (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Rear-lunges-1-1024x1015.png"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/zancada-atras-2.png",
+    "alt": "Zancada hacia atrás (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Rear-lunges-2-1024x1015.png",
+    "nota": "Con barra: sin peso, el gesto es el mismo."
+   }
+  ],
+  "puente-gluteo": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/puente-gluteo-1.png",
+    "alt": "Puente de glúteo (ilustración)",
+    "autor": "Marianne Gilbak",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Glute-bridge.png"
+   }
+  ],
+  "flexiones": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/flexiones-1.png",
+    "alt": "Flexiones (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Push-ups-1.png"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/flexiones-2.png",
+    "alt": "Flexiones (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Push-ups-2.png"
+   }
+  ],
+  "fondos-silla": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/fondos-silla-1.png",
+    "alt": "Fondos en silla (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/197/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/fondos-silla-2.png",
+    "alt": "Fondos en silla (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/197/view/"
+   }
+  ],
+  "plancha": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/plancha-1.png",
+    "alt": "Plancha (ilustración)",
+    "autor": "utkb",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/458/view/"
+   }
+  ],
+  "plancha-lateral": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/plancha-lateral-1.png",
+    "alt": "Plancha lateral (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Side-plank-1.png"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/plancha-lateral-2.png",
+    "alt": "Plancha lateral (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Side-plank-2.png"
+   }
+  ],
+  "superman": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/superman-1.png",
+    "alt": "Superman (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Supermans-1.png"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/superman-2.png",
+    "alt": "Superman (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Supermans-2.png"
+   }
+  ],
+  "sentadilla-liga": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/sentadilla-liga-1.png",
+    "alt": "Sentadilla con liga (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Squats_with_exercise_bands_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/sentadilla-liga-2.png",
+    "alt": "Sentadilla con liga (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Squats_with_exercise_bands_2.svg"
+   }
+  ],
+  "remo-liga": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/remo-liga-1.gif",
+    "alt": "Remo con liga (animación)",
+    "autor": "GyorgyGajdos",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Bent_over_rows_with_resistance_bands_01.gif"
+   }
+  ],
+  "press-hombro-liga": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-hombro-liga-1.gif",
+    "alt": "Press de hombros con liga (animación)",
+    "autor": "GyorgyGajdos",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Overhead_press_demonstration_with_resistance_bands.gif"
+   }
+  ],
+  "pallof-liga": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/pallof-liga-1.png",
+    "alt": "Press Pallof (ilustración)",
+    "autor": "",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/1194/view/",
+    "ia": true,
+    "nota": "Con polea en lugar de liga: el gesto es el mismo."
+   }
+  ],
+  "curl-liga": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/curl-liga-1.png",
+    "alt": "Curl de bíceps con liga (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Quick_alternating_bicep_curls_with_band_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/curl-liga-2.png",
+    "alt": "Curl de bíceps con liga (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Quick_alternating_bicep_curls_with_band_2.svg"
+   }
+  ],
+  "puente-liga": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/puente-gluteo-1.png",
+    "alt": "Puente con liga (ilustración)",
+    "autor": "Marianne Gilbak",
+    "licencia": "cc-by-sa-4.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Glute-bridge.png",
+    "nota": "Sin liga: el gesto es el mismo, con la liga sobre las rodillas."
+   }
+  ],
+  "rumano-mancuernas": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/rumano-mancuernas-1.png",
+    "alt": "Peso muerto rumano con mancuernas (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Romanian_dead_lift_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/rumano-mancuernas-2.png",
+    "alt": "Peso muerto rumano con mancuernas (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Romanian_dead_lift_2.svg",
+    "nota": "Con barra en lugar de mancuernas: el gesto es el mismo."
+   }
+  ],
+  "zancada-mancuernas": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/zancada-mancuernas-1.png",
+    "alt": "Zancada con mancuernas (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/206/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/zancada-mancuernas-2.png",
+    "alt": "Zancada con mancuernas (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/206/view/"
+   }
+  ],
+  "press-banca-mancuernas": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-banca-mancuernas-1.png",
+    "alt": "Press de banca con mancuernas (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/75/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-banca-mancuernas-2.png",
+    "alt": "Press de banca con mancuernas (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/75/view/"
+   }
+  ],
+  "press-inclinado-mancuernas": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-inclinado-mancuernas-1.png",
+    "alt": "Press inclinado con mancuernas (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/537/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-inclinado-mancuernas-2.png",
+    "alt": "Press inclinado con mancuernas (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/537/view/"
+   }
+  ],
+  "press-militar-mancuernas": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-militar-mancuernas-1.png",
+    "alt": "Press de hombros con mancuernas (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/567/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-militar-mancuernas-2.png",
+    "alt": "Press de hombros con mancuernas (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/567/view/"
+   }
+  ],
+  "elevaciones-laterales": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/elevaciones-laterales-1.png",
+    "alt": "Elevaciones laterales (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/348/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/elevaciones-laterales-2.png",
+    "alt": "Elevaciones laterales (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/348/view/"
+   }
+  ],
+  "curl-mancuernas": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/curl-mancuernas-1.png",
+    "alt": "Curl de bíceps (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/92/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/curl-mancuernas-2.png",
+    "alt": "Curl de bíceps (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/92/view/"
+   }
+  ],
+  "triceps-mancuerna": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/triceps-mancuerna-1.gif",
+    "alt": "Extensión de tríceps por encima (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Seated-overhead-triceps-extension-1.gif"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/triceps-mancuerna-2.gif",
+    "alt": "Extensión de tríceps por encima (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Seated-overhead-triceps-extension-2.gif",
+    "nota": "Con barra en lugar de mancuerna: el gesto es el mismo."
+   }
+  ],
+  "paseo-granjero": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/paseo-granjero-1.jpg",
+    "alt": "Paseo del granjero (ilustración)",
+    "autor": "Johann van den Bergh",
+    "licencia": "cc-by-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Farmer%27s_Walk_short.JPG"
+   }
+  ],
+  "prensa": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/prensa-1.png",
+    "alt": "Prensa de piernas (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Leg-press-1-1024x670.png"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/prensa-2.png",
+    "alt": "Prensa de piernas (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Leg-press-2-1024x670.png"
+   }
+  ],
+  "extension-cuadriceps": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/extension-cuadriceps-1.png",
+    "alt": "Extensión de cuádriceps (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Leg-extensions-1-672x1024.png"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/extension-cuadriceps-2.png",
+    "alt": "Extensión de cuádriceps (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Leg-extensions-2-672x1024.png"
+   }
+  ],
+  "curl-femoral": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/curl-femoral-1.png",
+    "alt": "Curl femoral (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/365/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/curl-femoral-2.png",
+    "alt": "Curl femoral (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/365/view/"
+   }
+  ],
+  "jalon-polea": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/jalon-polea-1.png",
+    "alt": "Jalón al pecho (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Wide_grip_lat_pull_down_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/jalon-polea-2.png",
+    "alt": "Jalón al pecho (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Wide_grip_lat_pull_down_2.svg"
+   }
+  ],
+  "remo-polea": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/remo-polea-1.png",
+    "alt": "Remo sentado en polea (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/394/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/remo-polea-2.png",
+    "alt": "Remo sentado en polea (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/394/view/"
+   }
+  ],
+  "press-pecho-maquina": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-pecho-maquina-1.png",
+    "alt": "Press de pecho en máquina (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Machine_bench_press_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-pecho-maquina-2.png",
+    "alt": "Press de pecho en máquina (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Machine_bench_press_2.svg"
+   }
+  ],
+  "press-hombro-maquina": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-hombro-maquina-1.png",
+    "alt": "Press de hombros en máquina (ilustración 1 de 2)",
+    "autor": "wger.de",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/543/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/press-hombro-maquina-2.png",
+    "alt": "Press de hombros en máquina (ilustración 2 de 2)",
+    "autor": "wger.de",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/543/view/"
+   }
+  ],
+  "aperturas-maquina": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/aperturas-maquina-1.png",
+    "alt": "Aperturas en máquina (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/135/view/"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/aperturas-maquina-2.png",
+    "alt": "Aperturas en máquina (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "wger",
+    "fuenteUrl": "https://wger.de/es/exercise/135/view/"
+   }
+  ],
+  "gemelos-maquina": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/gemelos-maquina-1.png",
+    "alt": "Elevación de talones (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/gemelos-maquina-2.png",
+    "alt": "Elevación de talones (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_2.svg"
+   }
+  ],
+  "triceps-polea": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/triceps-polea-1.png",
+    "alt": "Tríceps en polea (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_cable_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/triceps-polea-2.png",
+    "alt": "Tríceps en polea (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_cable_2.svg"
+   }
+  ],
+  "crunch-polea": [
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/crunch-polea-1.png",
+    "alt": "Crunch en polea (ilustración 1 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_1.svg"
+   },
+   {
+    "tipo": "imagen",
+    "src": "assets/medios/crunch-polea-2.png",
+    "alt": "Crunch en polea (ilustración 2 de 2)",
+    "autor": "Everkinetic",
+    "licencia": "cc-by-sa-3.0",
+    "fuente": "commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_2.svg",
+    "nota": "Sentado en lugar de de rodillas: el gesto del tronco es el mismo."
+   }
+  ]
+ }
+}
