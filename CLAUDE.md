@@ -50,6 +50,9 @@ Same rules as every study site (policy "Progreso solo con cuenta Kopi" in `../ko
 
 Styles: `styles.css` = the base of English/Italian Trainer (up to the "Tema" block, copied) + its own dark theme.
 Same nav pattern and closing `.footer-sitios` line as the other sites (policy "Mismo menú y pie").
+"Trainers" dropdown (`.nav-menu`, opened by `assets/nav.js`) just before "Arquitechthor" on every page, with
+links to the other six trainers in footer order; when a trainer is added or renamed, update it in all seven
+repos.
 
 ## Checking changes
 
