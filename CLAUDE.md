@@ -38,6 +38,12 @@ straight to `main`). Plain HTML/CSS/JS, no build. Spanish UI. Created 2026-12-20
   (splits and dosage documented at the top of the file; 4-week cycle, week 4 deload; bodyweight is always the
   fallback). Sessions `gym-trainer.sesiones` = `{ "AAAA-MM-DD": { dia, semana, cargas } }`: **Personal Trainer
   reads this key** (site `gym-trainer`, API name `sesiones`) to tick its gym tasks — keep its shape.
+- `calentamiento.html` + `assets/calentamiento.js`: the warm-up page, first row of every session table in
+  `programa.js`. Videos come from the hand-curated `data/calentamiento.json` (`youtubeId`, `titulo`, `autor`, optional
+  `nota`; checked by `scripts/ejercicios.py --revisar`); the owner supplies them. The YouTube player
+  (`youtube-nocookie.com`) loads **only after a click**: no thumbnails or iframes from YouTube before that
+  (`aviso-legal.html#youtube`). It also shows the user's Kopi Tools links in "Gym Trainer" › "Calentamiento" once
+  `KopiCuenta.enlaces()` exists: pending the API route, see `../kopi-docs/mejoras/gym-trainer-enlaces-kopi.md`.
 - Health disclaimer in `aviso-legal.html` and at the end of each exercise and the programme: keep it.
 
 ## Kopi account (shared `assets/cuenta.js`)

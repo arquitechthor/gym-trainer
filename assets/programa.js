@@ -119,6 +119,7 @@
   function tablaDia(cfg, dia, semana, conCargas) {
     const cargasPrevias = Object.entries(sesiones()).sort().reverse().map(([, s]) => s.cargas || {});
     return `<table class="tabla-dia"><thead><tr><th>Ejercicio</th><th>Series × reps</th>${conCargas ? '<th>Peso o liga</th>' : ''}</tr></thead><tbody>
+      <tr class="fila-calentamiento"><td><a href="calentamiento.html">Calentamiento</a> <span class="text-faint">· antes de empezar</span></td><td>5–10 min</td>${conCargas ? '<td></td>' : ''}</tr>
       ${dia.ejercicios.map((it) => {
         const previa = cargasPrevias.find((c) => c[it.ej.id]);
         return `<tr><td><a href="${e(G.urlEjercicio(it.ej.id))}">${e(it.ej.nombre)}</a>${it.principal ? '' : ' <span class="text-faint">· accesorio</span>'}</td>
@@ -155,7 +156,7 @@
       <div class="dias-programa">${dias.map((d, i) => `<details ${i === s.dia ? 'open' : ''}><summary>Día ${i + 1} · ${e(d.nombre)}</summary>${tablaDia(cfg, d, s.semana, false)}</details>`).join('')}</div>
       <h2>Últimas sesiones</h2>
       <ul class="historial">${Object.entries(sesiones()).sort().reverse().slice(0, 10).map(([f, x]) => `<li>${e(f)} · ${e(dias[x.dia]?.nombre || `Día ${x.dia + 1}`)} · semana ${x.semana}</li>`).join('') || '<li class="text-faint">Todavía ninguna.</li>'}</ul>
-      <p class="text-faint aviso-salud">Calienta 5–10 minutos antes de empezar. Si algo duele (no confundas dolor con esfuerzo), para. Si tienes una lesión o una condición médica, consulta a un profesional.</p>`;
+      <p class="text-faint aviso-salud"><a href="calentamiento.html">Calienta 5–10 minutos</a> antes de empezar. Si algo duele (no confundas dolor con esfuerzo), para. Si tienes una lesión o una condición médica, consulta a un profesional.</p>`;
     $('cambiar').addEventListener('click', () => pintarFormulario(cfg));
     $('registrar')?.addEventListener('click', () => {
       const cargas = {};

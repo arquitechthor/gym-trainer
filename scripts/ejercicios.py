@@ -424,6 +424,7 @@ def revisar(lista):
             if p not in pats:
                 errores.append(f'{eq}: falta un ejercicio de {p}')
     errores += revisar_medios({x['id'] for x in lista})
+    errores += revisar_calentamiento()
     return errores
 
 
@@ -450,6 +451,22 @@ def revisar_medios(ids):
                 errores.append(f'medios {i}: faltan fuenteUrl (https) o alt')
             if 'autor' not in it:
                 errores.append(f'medios {i}: falta autor ("" si la fuente no lo indica)')
+    return errores
+
+
+def revisar_calentamiento():
+    """data/calentamiento.json (vídeos de YouTube de calentamiento.html): id válido, sin repetir, con título y autor."""
+    errores = []
+    vistos = set()
+    for v in json.loads((RAIZ / 'data' / 'calentamiento.json').read_text(encoding='utf-8'))['videos']:
+        i = v.get('youtubeId', '')
+        if not re.fullmatch(r'[\w-]{11}', i):
+            errores.append(f'calentamiento: youtubeId no válido {i!r}')
+        if i in vistos:
+            errores.append(f'calentamiento: vídeo repetido {i}')
+        vistos.add(i)
+        if not v.get('titulo') or not v.get('autor'):
+            errores.append(f'calentamiento {i}: faltan titulo o autor')
     return errores
 
 
