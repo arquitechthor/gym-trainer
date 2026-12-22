@@ -1,0 +1,30 @@
+{
+  "id": "/gym-trainer/",
+  "name": "Gym Trainer",
+  "short_name": "Gym Trainer",
+  "description": "Enciclopedia de ejercicios y programas de entrenamiento",
+  "lang": "es",
+  "start_url": "/gym-trainer/",
+  "scope": "/gym-trainer/",
+  "display": "standalone",
+  "background_color": "#111214",
+  "theme_color": "#111214",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
